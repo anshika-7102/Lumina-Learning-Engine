@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 210 40% 98%;
+  }
+
+  * {
+    @apply border-slate-800;
+  }
+  
+  body {
+    @apply bg-obsidian text-slate-100;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+.glass-panel {
+  @apply bg-slate-900/40 backdrop-blur-md border border-slate-800/50 shadow-xl;
+}
